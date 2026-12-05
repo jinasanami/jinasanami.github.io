@@ -132,6 +132,17 @@ index = false
 title = "NEWS"
 
 [[params.news.items]]
+title = "5th SP「Inner Unreality」発売＆ながコミマルシェ2出展決定"
+date = "2026/12/01"
+content = """
+トランスジャズ第6弾。
+
+2026年12月6日の「ながコミマルシェ3」にて[ミュージックカード](/music/nrmh-8)を発売予定（小間番号：6）。
+
+なお、同日より、RURITANIA MUSIC STOREでの販売及びBandcamp、DLsite、メロンブックスでのデジタル配信も開始予定です。
+"""
+
+[[params.news.items]]
 title = "4th EP「Psybernation」発売＆M3-2026秋出展決定"
 date = "2026/10/02"
 content = """
