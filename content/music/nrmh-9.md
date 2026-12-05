@@ -1,5 +1,5 @@
 ---
-title: "インナー・アンリアリティ [ミュージックカード]"
+title: "エゴイズム [ミュージックカード]"
 date: 2026-12-30
 image: "/img/music/nrmh-9.png"
 tags:
