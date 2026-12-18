@@ -12,10 +12,8 @@ tags:
 - 発売元：中村音楽工業/日本ルリタニアレコード
 - 品番：NRMH-9
 - 価格：￥600+消費税
-<!--
 - 入手
-    - [RURITANIA MUSIC STORE](https://nmimusic.booth.pm/items/9134653)
--->
+    - [RURITANIA MUSIC STORE](https://nmimusic.booth.pm/items/9134659)
 
 **麻浪迅 6th SP・トランスジャズシリーズ 第7弾。たまには自我を出したっていいじゃない。エゴイズム。**
 
