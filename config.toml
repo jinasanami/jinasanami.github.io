@@ -93,11 +93,7 @@ url = "https://jinasanami.bandcamp.com"
 
 [[params.hero.socialLinks.fontAwesomeIcons]]
 icon = "fab fa-soundcloud"
-url = "https://soundcloud.com/hayatehay"
-
-[[params.hero.socialLinks.customIcons]]
-icon = "/img/logo/skeb.png"
-url = "https://skeb.jp/@hayatehay"
+url = "https://soundcloud.com/jinasanami"
 
 [[params.hero.socialLinks.fontAwesomeIcons]]
 icon = "fab fa-github"
@@ -132,12 +128,23 @@ index = false
 title = "NEWS"
 
 [[params.news.items]]
+title = "6th SP「EGOYTHM」発売＆コミックマーケット109出展決定"
+date = "2026/12/19"
+content = """
+トランスジャズ第6弾。
+
+2026年12月30日の「コミックマーケット109」Day2にて[ミュージックカード](/music/nrmh-9)を発売予定（東7ホール、小間番号：J-27a）。
+
+なお、同日より、RURITANIA MUSIC STOREでの販売及びBandcamp、DLsite、メロンブックスでのデジタル配信も開始予定です。
+"""
+
+[[params.news.items]]
 title = "5th SP「Inner Unreality」発売＆ながコミマルシェ2出展決定"
 date = "2026/12/01"
 content = """
 トランスジャズ第6弾。
 
-2026年12月6日の「ながコミマルシェ3」にて[ミュージックカード](/music/nrmh-8)を発売予定（小間番号：6）。
+2026年12月6日の「ながコミマルシェ2」にて[ミュージックカード](/music/nrmh-8)を発売予定（小間番号：6）。
 
 なお、同日より、RURITANIA MUSIC STOREでの販売及びBandcamp、DLsite、メロンブックスでのデジタル配信も開始予定です。
 """
